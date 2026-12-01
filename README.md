@@ -32,7 +32,7 @@ Desenvolvo **aplicativos para os mais diversos fins**: sistemas de gestão, cont
 <p align="left">
     <img alt="Power Apps" src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge"/>
     <img alt="Power Automate" src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge"/>
-    <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&labelColor=F2C811&color=F2C811"/>
+    <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge"/>
     <img alt="SharePoint" src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge"/>
     <img alt="Excel" src="https://img.shields.io/badge/Excel%20%2B%20VBA-217346?style=for-the-badge"/>
 </p>
