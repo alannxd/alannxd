@@ -39,7 +39,7 @@ Desenvolvo **aplicativos para os mais diversos fins**: sistemas de gestão, cont
 </p>
 
 <p align="left">
-    <img alt="Tecnologias" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,html,css,mysql,git,vscode"/>
+    <img alt="Tecnologias" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,c,cs,java,kotlin,html,css,mysql,git,vscode&perline=14"/>
 </p>
 
 ---
